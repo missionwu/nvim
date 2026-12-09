@@ -26,6 +26,6 @@ vim.api.nvim_create_autocmd({ "CursorMovedI", "InsertEnter" }, {
 vim.api.nvim_create_autocmd("FileType", {
     pattern = { "text", "markdown" },
     callback = function()
-        vim.o.wrap = true
+        vim.wo.wrap = true
     end,
 })
