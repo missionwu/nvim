@@ -4,7 +4,6 @@ vim.o.foldlevelstart = 99
 vim.o.foldenable = true
 vim.o.foldmethod = "expr"
 vim.o.foldexpr = "v:lua.vim.treesitter.foldexpr()"
-vim.opt.fillchars:append { fold = " " }
 
 -- https://github.com/patricorgi/dotfiles/blob/main/.config/nvim/lua/config/folding.lua
 -- Source: https://www.reddit.com/r/neovim/comments/1fzn1zt/custom_fold_text_function_with_treesitter_syntax/

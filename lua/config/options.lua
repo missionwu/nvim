@@ -14,7 +14,7 @@ vim.o.shortmess = "ltToOCFI"
 
 vim.o.list = true
 vim.o.listchars = "tab:» ,trail:■"
-vim.o.fillchars = "eob: ,"
+vim.o.fillchars = "eob: ,fold: ,"
 
 vim.o.backup = false
 vim.o.swapfile = false
