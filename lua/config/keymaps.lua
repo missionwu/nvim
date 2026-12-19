@@ -33,6 +33,19 @@ bind("c", "<C-p>", "<up>",      { silent = false })
 bind("c", "<C-h>", "<C-left>",  { silent = false })
 bind("c", "<C-l>", "<C-right>", { silent = false })
 
+-- terminal
+bind("t", "<C-q>", "<C-\\><C-n>")
+bind("n", "<C-\\>", function()
+    local w = vim.o.columns
+    local h = vim.o.lines
+    if w > h * 2 + 5 then
+        vim.cmd("rightbelow vsp")
+    else
+        vim.cmd("rightbelow sp")
+    end
+    vim.cmd("terminal")
+    vim.cmd("startinsert")
+end)
 
 -- export bind
 return { bind = bind }
